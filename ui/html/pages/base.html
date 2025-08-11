@@ -1,5 +1,6 @@
 {{define "base"}}
 
+<<<<<<< HEAD
     <html lang='en'>
         <head>
             <meta charset='utf-8'>
@@ -29,4 +30,28 @@
             <script src="/static/js/main.js" type="text/javascript"></script>
         </body>
     </html>
+=======
+<html lang='en'>
+    <head>
+        <meta charset='utf-8'>
+        <title>{{template "title" .}} - Snippetbox</title>
+    </head>
+    <body>
+        <header>
+
+            <h1><a href='/'>Snippetbox</a></h1>
+        </header>
+
+        <nav>
+                {{template "nav" .}}
+        </nav>
+
+        <main>
+            {{template "main" .}}
+        </main>
+
+        <footer>Powered by <a href='https://golang.org/'>Go</a></footer>
+    </body>
+</html>
+>>>>>>> master
 {{end}}
