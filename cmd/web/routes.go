@@ -2,7 +2,7 @@ package main
 
 import "net/http"
 
-func ( app *application) routes() *http.ServeMux{
+func (app *application) routes() *http.ServeMux {
 
 	mux := http.NewServeMux()
 
@@ -11,7 +11,7 @@ func ( app *application) routes() *http.ServeMux{
 	mux.Handle("/static/", http.StripPrefix("/static/", fileServer))
 
 	mux.HandleFunc("/", app.home)
-	mux.HandleFunc("/snippet/view", app.snippetCreate)
+	mux.HandleFunc("/snippet/view", app.snippetView)
 	mux.HandleFunc("/snippet/create", app.snippetCreate)
 
 	return mux
