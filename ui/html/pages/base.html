@@ -19,6 +19,12 @@
                 {{template "nav" .}}
         </nav>
 
+        {{with .Flash}}
+
+        <div class='flash'>{{.}}</div>
+
+        {{end}}
+
         <main>
             {{template "main" .}}
         </main>
